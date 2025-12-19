@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ePortfolio | Ciências Farmacêuticas - FFUP</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="images/logo-ffup.png" alt="Logo FFUP" class="logo">
+                    <div class="header-text">
+                        <h1>ePortfolio</h1>
+                        <p>Mestrado Integrado em Ciências Farmacêuticas | 1º Ano</p>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <button class="nav-toggle" id="navToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#inicio" class="nav-link active">Início</a></li>
+                        <li><a href="#sobre" class="nav-link">Sobre Mim</a></li>
+                        <li><a href="#departamentos" class="nav-link">Departamentos</a></li>
+                        <li><a href="#unidades" class="nav-link">Unidades Curriculares</a></li>
+                        <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                        <li><a href="#reflexoes" class="nav-link">Reflexões</a></li>
+                        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">Farmacêutico e Sociedade</h2>
+                    <p class="hero-subtitle">Jornada de Aprendizagem no 1º Ano de Ciências Farmacêuticas</p>
+                    <p class="hero-description" id="hero-description">
+                        <!-- EDITAR: Adicione aqui uma breve introdução pessoal -->
+                        Este ePortfolio documenta o meu percurso académico durante o primeiro ano do Mestrado Integrado em Ciências Farmacêuticas na FFUP. Aqui reflito sobre as experiências vividas, os conhecimentos adquiridos e as competências desenvolvidas através do contacto com os diversos Departamentos e Laboratórios da faculdade.
+                    </p>
+                    <a href="#unidades" class="btn-primary">Explorar Percurso</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/profile-photo.jpg" alt="Foto de Perfil" id="profile-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section id="sobre" class="section about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-icon">👤</div>
+                    <h3>Identificação</h3>
+                    <p id="about-identification">
+                        <!-- EDITAR: Adicione seus dados pessoais -->
+                        <strong>Nome:</strong>Lourenço Campos<br>
+                        <strong>Curso:</strong> Mestrado Integrado em Ciências Farmacêuticas<br>
+                        <strong>Ano Letivo:</strong> 2025/2026<br>
+                        <strong>Instituição:</strong> Faculdade de Farmácia da Universidade do Porto
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Motivação</h3>
+                    <p id="about-motivation">
+                        <!-- EDITAR: Explique sua motivação para o curso -->
+                        A escolha de Ciências Farmacêuticas nasceu da minha vontade de aliar o conhecimento científico ao cuidado com as pessoas. O farmacêutico tem um papel fundamental na promoção da saúde e na sociedade, e é esse impacto direto que me motiva a desenvolver-me nesta área com dedicação e responsabilidade.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🌟</div>
+                    <h3>Objetivos</h3>
+                    <p id="about-goals">
+                        <!-- EDITAR: Descreva seus objetivos académicos e profissionais -->
+                        Os meus objetivos passam por consolidar uma base científica sólida em química, biologia e farmacologia, desenvolver competências práticas laboratoriais, e construir uma visão crítica e humanizada da profissão farmacêutica, sempre orientada para a excelência no cuidado ao paciente.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departamentos FFUP -->
+    <section id="departamentos" class="section departments">
+        <div class="container">
+            <h2 class="section-title">Departamentos e Laboratórios FFUP</h2>
+            <p class="section-intro">
+                O Mestrado Integrado em Ciências Farmacêuticas está organizado em três Departamentos principais, cada um com laboratórios especializados que proporcionam uma formação multidisciplinar e abrangente.
+            </p>
+            
+            <div class="departments-grid">
+                <!-- Departamento 1 -->
+                <div class="department-card">
+                    <div class="department-icon">⚗️</div>
+                    <h3>Departamento de Ciências Químicas</h3>
+                    <div class="labs-list">
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Bromatologia e Hidrologia</span>
+                        </div>
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Química Aplicada</span>
+                        </div>
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Química Orgânica e Farmacêutica</span>
+                        </div>
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Farmacognosia</span>
+                        </div>
+                    </div>
+                    <p class="department-description">
+                        Focado nas ciências químicas aplicadas ao desenvolvimento e análise de medicamentos, desde a síntese orgânica à caracterização de compostos naturais e sintéticos.
+                    </p>
+                </div>
+
+                <!-- Departamento 2 -->
+                <div class="department-card">
+                    <div class="department-icon">🧬</div>
+                    <h3>Departamento de Ciências Biológicas</h3>
+                    <div class="labs-list">
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Bioquímica</span>
+                        </div>
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Microbiologia</span>
+                        </div>
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Toxicologia</span>
+                        </div>
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Unidade de Análises Clínicas</span>
+                        </div>
+                    </div>
+                    <p class="department-description">
+                        Dedicado ao estudo dos sistemas biológicos, desde processos bioquímicos celulares até análises microbiológicas e toxicológicas essenciais para a segurança dos medicamentos.
+                    </p>
+                </div>
+
+                <!-- Departamento 3 -->
+                <div class="department-card">
+                    <div class="department-icon">💊</div>
+                    <h3>Departamento de Ciências do Medicamento</h3>
+                    <div class="labs-list">
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Farmacologia</span>
+                        </div>
+                        <div class="lab-item">
+                            <span class="lab-bullet">•</span>
+                            <span>Laboratório de Tecnologia Farmacêutica</span>
+                        </div>
+                    </div>
+                    <p class="department-description">
+                        Centrado no estudo dos efeitos dos medicamentos no organismo e no desenvolvimento de formas farmacêuticas, garantindo eficácia, segurança e qualidade terapêutica.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unidades Curriculares -->
+    <section id="unidades" class="section courses">
+        <div class="container">
+            <h2 class="section-title">Unidades Curriculares | 1º Ano, 1º Semestre</h2>
+            <p class="section-intro">
+                O primeiro semestre proporcionou uma introdução abrangente às ciências farmacêuticas, combinando teoria com prática laboratorial intensiva.
+            </p>
+
+            <div class="courses-container">
+                
+                <!-- UC 1 -->
+                <div class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">⚡</div>
+                        <div>
+                            <h3>Biofísica e Física Farmacêutica</h3>
+                            <span class="course-lab">Laboratório de Química Aplicada</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <p id="course-biofisica">
+                            <!-- EDITAR: Personalize a descrição -->
+                            Esta unidade curricular permitiu-me compreender os princípios físicos fundamentais aplicados à farmácia. Através de aulas teóricas, teórico-práticas e práticas, explorei fenómenos como ondas, eletricidade, fenómenos de superfície e de transporte. As sete experiências laboratoriais - incluindo adsorção, viscosidade, eletroforese e refração - foram essenciais para consolidar os conceitos teóricos e desenvolver competências de trabalho experimental.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- UC 2 -->
+                <div class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">🧪</div>
+                        <div>
+                            <h3>Química Geral e Inorgânica</h3>
+                            <span class="course-lab">Laboratório de Química Aplicada</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <p id="course-quimica">
+                            <!-- EDITAR: Personalize a descrição -->
+                            Aprendi os fundamentos da química necessários para compreender as interações químicas dos medicamentos. Abordámos nomenclatura química, balanceamento de reações, ligações químicas e solubilidade. Os oito trabalhos laboratoriais permitiram-me aplicar a teoria na prática, desenvolvendo rigor científico e técnicas laboratoriais fundamentais. A resolução de exercícios nas aulas teórico-práticas foi crucial para dominar os conceitos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- UC 3 -->
+                <div class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">📊</div>
+                        <div>
+                            <h3>Matemática e Bioestatística</h3>
+                            <span class="course-lab">Departamento de Ciências Químicas</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <p id="course-matematica">
+                            <!-- EDITAR: Personalize a descrição -->
+                            Esta foi uma das unidades mais desafiantes, mas também das mais gratificantes. Desenvolvi competências em análise estatística e tratamento de dados, essenciais para a investigação farmacêutica. O domínio do Microsoft Excel foi fundamental, permitindo-me trabalhar com matrizes, funções exponenciais e logarítmicas, probabilidades e inferências estatísticas. Compreendi como se estudam efeitos e dosagens de medicamentos através de métodos quantitativos rigorosos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- UC 4 -->
+                <div class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">🔬</div>
+                        <div>
+                            <h3>Biologia Celular</h3>
+                            <span class="course-lab">Laboratório de Bioquímica</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <p id="course-biologia">
+                            <!-- EDITAR: Personalize a descrição -->
+                            O contacto direto com a microscopia e as técnicas de observação celular foi fascinante. Realizei quizzes inovadores com recurso a Inteligência Artificial, o que considero uma abordagem atual e útil. Nos cinco trabalhos práticos, observei células em diferentes fases da mitose, pratiquei micrometria, identifiquei células sanguíneas (linfócitos, neutrófilos, eosinófilos, basófilos e monócitos) e células do epitélio bucal, e aprendi diversas técnicas de coloração. Sinto-me muito mais confiante num ambiente laboratorial.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- UC 5 -->
+                <div class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">👥</div>
+                        <div>
+                            <h3>Farmacêutico e Sociedade</h3>
+                            <span class="course-lab">Laboratório de Toxicologia / Farmacologia</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <p id="course-farmaceutico">
+                            <!-- EDITAR: Personalize a descrição -->
+                            Esta unidade curricular abriu-me os olhos para a diversidade de caminhos profissionais disponíveis em Ciências Farmacêuticas. Através de seminários com diversos profissionais, conheci diferentes áreas de atuação - desde a farmácia comunitária à investigação, passando pela indústria e pela saúde pública. Participei ativamente formulando questões aos convidados e produzindo conteúdo audiovisual sobre temas relevantes. Os quizzes após cada seminário ajudaram-me a reter e refletir sobre os conteúdos apresentados.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- UC 6 -->
+                <div class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">🫀</div>
+                        <div>
+                            <h3>Anatomia e Histologia</h3>
+                            <span class="course-lab">Laboratório de Farmacologia</span>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <p id="course-anatomia">
+                            <!-- EDITAR: Personalize a descrição -->
+                            Compreender a estrutura do corpo humano foi fundamental para contextualizar a ação dos medicamentos. Realizei quatro trabalhos de grupo abrangentes, cada um com componentes de patologia, anatomia, histologia e avaliação clínica. Estudámos casos clínicos como osteossarcoma, esquizofrenia, cirrose e AVC hemorrágico. A observação de lâminas histológicas permitiu-me explorar planos anatómicos, tecidos básicos, sistemas nervoso, endócrino, digestivo, urinário, cardiovascular e respiratório. Esta abordagem integrada foi extremamente enriquecedora.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria de Trabalhos -->
+    <section id="galeria" class="section gallery">
+        <div class="container">
+            <h2 class="section-title">Galeria de Trabalhos Práticos</h2>
+            <p class="section-intro">
+                Registos fotográficos das experiências laboratoriais e atividades práticas realizadas ao longo do 1º semestre.
+            </p>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- As imagens serão inseridas dinamicamente pelo JavaScript -->
+            </div>
+
+            <div class="gallery-modal" id="galleryModal">
+                <span class="gallery-close">&times;</span>
+                <img class="gallery-modal-content" id="modalImage">
+                <div class="gallery-caption" id="modalCaption"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reflexões -->
+    <section id="reflexoes" class="section reflections">
+        <div class="container">
+            <h2 class="section-title">Reflexões sobre o Processo de Aprendizagem</h2>
+            <p class="section-intro">
+                Uma análise crítica e pessoal do meu percurso durante o primeiro semestre do curso.
+            </p>
+
+            <div class="reflection-cards">
+                
+                <!-- Reflexão 1 -->
+                <div class="reflection-card">
+                    <div class="reflection-icon">🎓</div>
+                    <h3 id="reflection-1-title">Adaptação ao Ensino Superior</h3>
+                    <p id="reflection-1-text">
+                        <!-- EDITAR: Sua reflexão pessoal -->
+                        A transição para o ensino superior exigiu uma mudança significativa na minha forma de estudar e organizar o tempo. A carga horária intensiva, especialmente de aulas práticas, obrigou-me a desenvolver uma gestão de tempo mais eficaz. O ritmo acelerado das aulas teóricas e a necessidade de autonomia no estudo foram desafios iniciais que consegui superar com persistência. Aprendi que o sucesso académico depende tanto da dedicação individual como da colaboração com os colegas.
+                    </p>
+                </div>
+
+                <!-- Reflexão 2 -->
+                <div class="reflection-card">
+                    <div class="reflection-icon">🔬</div>
+                    <h3 id="reflection-2-title">Desenvolvimento de Competências Laboratoriais</h3>
+                    <p id="reflection-2-text">
+                        <!-- EDITAR: Sua reflexão pessoal -->
+                        As aulas práticas foram o ponto alto deste semestre. Inicialmente sentia-me inseguro no manuseamento de equipamentos e na execução de protocolos experimentais, mas a prática constante trouxe confiança. Aprendi a importância do rigor científico, do registo detalhado de observações e da análise crítica dos resultados. A interação com microscópios, balanças analíticas, espectrofotómetros e outros equipamentos especializados deu-me uma base prática sólida. Reconheço agora que a teoria só faz sentido quando aplicada e testada experimentalmente.
+                    </p>
+                </div>
+
+                <!-- Reflexão 3 -->
+                <div class="reflection-card">
+                    <div class="reflection-icon">👥</div>
+                    <h3 id="reflection-3-title">Trabalho em Equipa e Colaboração</h3>
+                    <p id="reflection-3-text">
+                        <!-- EDITAR: Sua reflexão pessoal -->
+                        Os trabalhos de grupo ensinaram-me competências que vão além do conhecimento científico. Aprendi a comunicar eficazmente, a ouvir perspetivas diferentes, a gerir conflitos e a distribuir tarefas de forma equilibrada. Nas aulas práticas, a colaboração com os colegas foi fundamental para o sucesso das experiências. Percebi que na profissão farmacêutica o trabalho em equipa multidisciplinar é essencial, e essas primeiras experiências colaborativas foram preparatórias para o futuro profissional.
+                    </p>
+                </div>
+
+                <!-- Reflexão 4 -->
+                <div class="reflection-card">
+                    <div class="reflection-icon">💡</div>
+                    <h3 id="reflection-4-title">Descoberta da Profissão Farmacêutica</h3>
+                    <p id="reflection-4-text">
+                        <!-- EDITAR: Sua reflexão pessoal -->
+                        A unidade curricular de Farmacêutico e Sociedade foi reveladora. Antes do curso tinha uma visão limitada da profissão, associada principalmente à farmácia comunitária. Os seminários mostraram-me um leque vasto de áreas - investigação clínica, indústria farmacêutica, análises clínicas, farmacovigilância, regulamentação, entre outras. Esta diversidade reforçou a minha motivação e ajudou-me a perceber que tenho múltiplos caminhos à minha frente. Sinto-me agora mais consciente do impacto social da profissão e da responsabilidade que ela implica.
+                    </p>
+                </div>
+
+                <!-- Reflexão 5 -->
+                <div class="reflection-card">
+                    <div class="reflection-icon">📈</div>
+                    <h3 id="reflection-5-title">Desafios e Superação</h3>
+                    <p id="reflection-5-text">
+                        <!-- EDITAR: Sua reflexão pessoal -->
+                        Nem tudo foi fácil. Disciplinas como Matemática e Bioestatística exigiram um esforço extra e momentos de frustração. Houve trabalhos que não correram como esperado e experiências laboratoriais com resultados inesperados. No entanto, cada dificuldade foi uma oportunidade de aprendizagem. Aprendi a procurar ajuda quando necessário, a consultar bibliografia adicional e a não desistir perante obstáculos. Esta resiliência é uma competência que levarei comigo ao longo de todo o percurso académico e profissional.
+                    </p>
+                </div>
+
+                <!-- Reflexão 6 -->
+                <div class="reflection-card">
+                    <div class="reflection-icon">🚀</div>
+                    <h3 id="reflection-6-title">Perspetivas para o Futuro</h3>
+                    <p id="reflection-6-text">
+                        <!-- EDITAR: Sua reflexão pessoal -->
+                        Termino este primeiro semestre com uma sensação de conquista e de curiosidade renovada. Os conhecimentos adquiridos são apenas a base para tudo o que está por vir. Sinto-me preparado para os desafios dos próximos semestres e ansioso por aprofundar áreas específicas que me despertaram maior interesse. O contacto com diferentes laboratórios e departamentos deu-me uma visão holística das ciências farmacêuticas. Estou comprometido em continuar a desenvolver-me como estudante e, futuramente, como profissional que contribui positivamente para a saúde e bem-estar da sociedade.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Competências Desenvolvidas -->
+    <section class="section skills">
+        <div class="container">
+            <h2 class="section-title">Competências Desenvolvidas</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-icon">🔬</div>
+                    <h3>Técnicas Laboratoriais</h3>
+                    <p>Domínio de técnicas experimentais, manuseamento de equipamentos especializados e aplicação de protocolos científicos com rigor e segurança.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">📊</div>
+                    <h3>Análise de Dados</h3>
+                    <p>Capacidade de tratamento estatístico de dados, interpretação de resultados experimentais e utilização de ferramentas informáticas de análise.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🧠</div>
+                    <h3>Pensamento Científico</h3>
+                    <p>Desenvolvimento do raciocínio crítico, capacidade de formular hipóteses, questionar resultados e fundamentar conclusões em evidência científica.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">👥</div>
+                    <h3>Trabalho Colaborativo</h3>
+                    <p>Competências de trabalho em equipa, comunicação eficaz, partilha de responsabilidades e colaboração em contexto multidisciplinar.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">📚</div>
+                    <h3>Aprendizagem Autónoma</h3>
+                    <p>Capacidade de pesquisa independente, gestão de tempo, consulta de bibliografia científica e atualização contínua de conhecimentos.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">⚖️</div>
+                    <h3>Responsabilidade Profissional</h3>
+                    <p>Consciência ética, compreensão do papel social do farmacêutico e compromisso com a qualidade e segurança no cuidado ao paciente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informações de Contacto</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <strong>Email:</strong>
+                            <p id="contact-email"><!-- EDITAR --> up202407180@up.pt</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🎓</span>
+                        <div>
+                            <strong>Instituição:</strong>
+                            <p>Faculdade de Farmácia da Universidade do Porto</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="contact-image">
+                    <img src="images/ffup-building.jpg" alt="FFUP" id="contact-building-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year">2025</span> | ePortfolio - Farmacêutico e Sociedade | <span id="footer-name"><!-- EDITAR --> Lourenço Campos</span></p>
+            <p class="footer-subtitle">Faculdade de Farmácia da Universidade do Porto</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
